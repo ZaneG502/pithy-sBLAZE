@@ -1,4 +1,4 @@
-package com.example.mixin;
+package com.github.zaneg502.pithysblaze.mixin;
 
 import net.minecraft.client.gui.GuiMainMenu;
 import org.spongepowered.asm.mixin.Mixin;
